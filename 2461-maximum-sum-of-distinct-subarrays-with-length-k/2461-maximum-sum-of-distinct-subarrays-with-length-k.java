@@ -1,35 +1,35 @@
 class Solution {
     public long maximumSubarraySum(int[] nums, int k) {
 
-        int i = 0;
-        long sum = 0;
-        long max = 0;
+        int i = 0 ; 
+        long sum = 0 ; 
+        long max = 0 ; 
 
-        HashMap<Integer, Integer> map = new HashMap<>();
+        HashMap<Integer , Integer > map = new HashMap<>() ; 
 
-        for (int j = 0; j < nums.length; j++) {
+        for(int j = 0 ; j< nums.length ; j++ ){
 
-            sum += nums[j];
-            map.put(nums[j], map.getOrDefault(nums[j], 0) + 1);
+            map.put(nums[j] , map.getOrDefault(nums[j] , 0)+1) ; 
+            sum = sum + nums[j] ; 
 
-            if (j - i + 1 > k) {
+            while(  map.get(nums[j]) > 1 || j-i +1 > k){
+                map.put(nums[i] , map.get(nums[i])-1) ;
 
-                sum -= nums[i];
-
-                map.put(nums[i], map.get(nums[i]) - 1);
-
-                if (map.get(nums[i]) == 0) {
-                    map.remove(nums[i]);
+                if(map.get(nums[i]) == 0){
+                    map.remove(nums[i]) ; 
                 }
-
-                i++;
+                sum = sum - nums[i] ;
+                i++ ; 
             }
 
-            if (j - i + 1 == k && map.size() == k) {
-                max = Math.max(max, sum);
+            if(j-i+1 == k){
+                
+                max= Math.max(sum , max) ; 
+            
             }
         }
 
-        return max;
+        
+return max ; 
     }
 }
