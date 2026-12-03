@@ -4,40 +4,37 @@ class MyCalendar{
 
     Map<Integer,Integer> map ; 
 
-  
-    public MyCalendar() {
+      public MyCalendar() {
 
-        map = new TreeMap<Integer,Integer>() ; 
-
-       
+        map = new TreeMap<>() ; 
 
     }
 
     public boolean book(int start, int end) {
 
-        map.put(start , map.getOrDefault(start , 0)+1) ;
-        map.put(end , map.getOrDefault(end , 0) -1) ;
-
-
+        map.put(start , map.getOrDefault(start ,0)+1) ; 
+        map.put(end , map.getOrDefault(end , 0)-1);
 
         int bookings = 0 ; 
 
-        for(Map.Entry<Integer , Integer> entry : map.entrySet()){
+        for(Map.Entry<Integer,Integer> entry : map.entrySet()){
 
-            bookings = bookings + entry.getValue() ; 
+            bookings = bookings + entry.getValue(); 
 
-            if(bookings > 1) {
-             
-             map.put(start,map.getOrDefault(start , 0 ) -1) ;
-             map.put(end ,map.getOrDefault(end , 0 ) +1) ;
+            if(bookings > 1){
 
-             return false ;
+                map.put(start , map.getOrDefault(start , 0) -1) ; 
+                map.put(end , map.getOrDefault(end , 0)+1) ;
+
+                return false ; 
+
+                
             }
         }
 
         return true ; 
 
-
+     
     }
 }
 
