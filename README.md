@@ -10,7 +10,7 @@ This repository contains my Java solutions for Data Structures and Algorithms.
 -  Greatest Common Divisor of Strings
 -  Kids With the Greatest Number of Candies
 -  Product of Array Except Self
--  Reverse The String
+-   Reverse The String
 -  Reverse The Vowels OfThe String
 -  Increase Triplet Subsequece
 
