@@ -33,8 +33,8 @@ class Solution {
             n2 = n2.next ;
         }
 
-        int temp = n1.val ;
-        n1.val = n2.val ;
+        int temp =n1.val  ;
+        n1.val = n2.val ; 
         n2.val = temp ; 
 
         return head ; 
