@@ -11,44 +11,47 @@
 class Solution {
     public ListNode reverseKGroup(ListNode head, int k) {
 
-        int len = 0 ; 
-        ListNode curr = head ; 
+            int len =  0 ;
 
-        while(curr != null){
-            len = len + 1 ; 
-            curr = curr.next ; 
-        }
+            ListNode curr = head ; 
 
-        int times = len/k  ; 
-
-        ListNode dummy = new ListNode(0) ; 
-        dummy.next = head ; 
-
-        ListNode p1 = dummy ;
-
-        curr = head ; 
-         
-
-        for(int i = 0 ; i< times ; i++){
-            int count = 0 ;
-            ListNode p2 = curr ; 
-            ListNode prev  = null ;
-
-            while(count < k){
-                count =  count + 1 ; 
-
-                ListNode next = curr.next ; 
-                curr.next = prev ; 
-                prev = curr ; 
-                curr = next ; 
+            while(curr != null ){
+                len = len + 1 ; 
+                curr = curr.next ; 
             }
 
-             p1.next = prev;
-            p2.next = curr ; 
+            int times = len / k ; 
 
-            p1 =  p2  ;
-        }
-        
-        return dummy.next ; 
+            ListNode dummy = new ListNode(0) ; 
+
+            ListNode p1 = dummy ; 
+            dummy.next = head ; 
+            curr = head ;  
+
+            for(int i = 0 ; i< times ; i++){
+
+                int count = 0 ;
+                ListNode p2 = curr ; 
+                ListNode prev = null ; 
+
+                while(count < k){
+                    count =  count+1 ; 
+
+                    ListNode next = curr.next;
+                    curr.next = prev ;
+                    prev = curr;
+                    curr = next;
+
+
+                }
+                p1.next = prev ;
+                p2.next = curr ;
+
+                p1= p2 ;
+            }
+
+            return dummy.next ; 
+
+
     }
 }
