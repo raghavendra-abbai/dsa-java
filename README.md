@@ -262,6 +262,7 @@ Goal: Complete LeetCode 75 and improve my problem-solving skills.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/raghavendra-abbai/dsa-javascript/tree/master/0020-valid-parentheses) |
+| [0094-binary-tree-inorder-traversal](https://github.com/raghavendra-abbai/dsa-javascript/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/raghavendra-abbai/dsa-javascript/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/raghavendra-abbai/dsa-javascript/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/raghavendra-abbai/dsa-javascript/tree/master/0394-decode-string) |
@@ -322,16 +323,19 @@ Goal: Complete LeetCode 75 and improve my problem-solving skills.
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/raghavendra-abbai/dsa-javascript/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/raghavendra-abbai/dsa-javascript/tree/master/0100-same-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/raghavendra-abbai/dsa-javascript/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/raghavendra-abbai/dsa-javascript/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/raghavendra-abbai/dsa-javascript/tree/master/0100-same-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/raghavendra-abbai/dsa-javascript/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/raghavendra-abbai/dsa-javascript/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/raghavendra-abbai/dsa-javascript/tree/master/0100-same-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/raghavendra-abbai/dsa-javascript/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Binary Lifting
